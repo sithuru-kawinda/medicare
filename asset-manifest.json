@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/medicare/static/css/main.e6c13ad2.css",
+    "main.js": "/medicare/static/js/main.cfe97b9b.js",
+    "index.html": "/medicare/index.html",
+    "main.e6c13ad2.css.map": "/medicare/static/css/main.e6c13ad2.css.map",
+    "main.cfe97b9b.js.map": "/medicare/static/js/main.cfe97b9b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.cfe97b9b.js"
+  ]
+}
