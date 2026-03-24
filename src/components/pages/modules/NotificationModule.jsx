@@ -68,9 +68,9 @@ export const NotificationModule = () => {
               <label>Message</label>
               <textarea rows={3} placeholder="Enter notification message..." />
             </div>
-            <button className="btn-primary" style={{ width: "100%", justifyContent: "center", borderRadius: 10 }}>
-              <Icon path={PATHS.send} size={14} color="white" /> Send Notification
-            </button>
+           <button className="btn-primary" style={{ width: "100%", justifyContent: "center" }}>
+             <Icon path={PATHS.send} size={16} color="white" /> Send Notification
+           </button>
           </div>
         </div>
       </div>
